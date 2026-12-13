@@ -28,4 +28,4 @@ A 7B model in a 6-round agent loop, where each round adds a tool output to the h
 
 ## Fine print
 
-All numbers come from **one machine** (RX 6800 XT, Ryzen 7 7800X3D), llama.cpp **b12921**, four models, median of 3 interleaved runs. Your results will differ. Full tables, method and caveats: [ROCM-VS-VULKAN.md](https://github.com/Trooper-code/rocm-windows-rdna2/blob/main/docs/ROCM-VS-VULKAN.md).
+All numbers come from **one machine** (RX 6800 XT, Ryzen 7 7800X3D), llama.cpp **b12921**, four models, median of 3 interleaved runs. Your results will differ. Newer releases (b13132 was tested) work with the same ROCm setup but haven't been benchmarked. Full tables, method and caveats: [ROCM-VS-VULKAN.md](https://github.com/Trooper-code/rocm-windows-rdna2/blob/main/docs/ROCM-VS-VULKAN.md).

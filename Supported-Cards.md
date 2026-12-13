@@ -4,7 +4,7 @@
 
 | Card | Chip | Status |
 |---|---|---|
-| RX 6800 XT | gfx1030 | **Confirmed working** (Windows 11, driver 32.0.21045.9003) |
+| RX 6800 XT | gfx1030 | **Confirmed working** (Windows 11, Adrenalin 26.9.1 / driver 32.0.21045.9003) |
 
 That's the only confirmed card so far. **If you have another RDNA2 card, please try it and [report back](Reporting-Your-Card)**, even if it fails.
 
